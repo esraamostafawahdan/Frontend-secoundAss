@@ -1,0 +1,78 @@
+#home{
+    background-color:#f7ecde ;
+}
+* {
+    font-family: "PT Sans Caption", sans-serif;
+}
+
+.heading h1{
+    font-family: "Pacifico", cursive;
+    color: rgb(53, 46, 40);
+    font-weight: 500;
+    font-size: 50px;
+    position: relative;
+      z-index: 2;
+      margin-bottom: 5rem;
+}
+.heading h1::before{
+    content:"";
+   
+    
+    width: 270px;
+    position: absolute;
+    top: 40px;
+    bottom: 0;
+    background-color: #fec160;
+    z-index: -1;
+    transition: all 0.5s;
+   
+   
+}
+.heading h1::after{
+        content:"";
+   margin-top: 70px;
+   
+   
+    border-bottom: dotted;
+    width: 100%;
+    position: absolute;
+    top:100%;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: transparent;
+
+}
+
+.heading h1:hover::before
+{
+    top: 25px;
+
+}
+h2{
+     font-family: "Righteous", sans-serif;
+     
+          font-weight: 500;
+     font-size: 25px;
+        background-image: linear-gradient(to right, #3fa55c,  #b1ac4a);
+        background-clip: text;
+        color: transparent; 
+   
+}
+.icon1,.icon2{
+    color: #3fa55c;
+    
+          font-weight: 500;
+     font-size: 25px;
+
+}
+.icon2{
+    color: #b1ac4a;
+}
+input{
+    border:1px solid rgba(48, 43, 39, 0.614) !important ;
+}
+::selection {
+  background-color: rgba(255, 166, 0, 0.655); /* Sets the background color of the selected text to red */
+  color: black; /* Sets the text color of the selected text to white */
+}
